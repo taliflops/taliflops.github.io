@@ -1,15 +1,9 @@
-import { StaticImageData } from "next/image";
-import { JSX } from "react";
+import { StaticImageData } from 'next/image';
+import { JSX } from 'react';
 
-type MenuOption = {
-  label: string;
-  path: string;
-  Icon: () => JSX.Element;
-};
+type MenuOption = { label: string; path: string; Icon: () => JSX.Element };
 
-type MenuOptions = {
-  [key: string]: MenuOption;
-};
+type MenuOptions = { [key: string]: MenuOption };
 
 type ModalContent = {
   title?: string;

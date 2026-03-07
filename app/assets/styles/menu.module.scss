@@ -86,10 +86,9 @@
   font-size: 1rem;
   margin: 0.5rem;
   transition: var(--fast);
-  font-weight: 600;
+  font-weight: 400;
 
   &:hover {
-    font-weight: 600;
     color: var(--highlight);
     text-shadow: var(--text_shadow);
   }
@@ -97,7 +96,7 @@
 
 .activeLink {
   @extend .link;
-  font-weight: 600;
+  font-weight: 500;
   color: var(--highlight);
   text-shadow: var(--text_shadow);
 }
@@ -110,7 +109,7 @@
 .brand {
   color: var(--highlight);
   font-size: 1.8rem;
-  font-family: "Montserrat", sans-serif;
+  font-family: 'Montserrat', sans-serif;
   font-weight: 700;
   text-decoration: none;
   position: absolute;

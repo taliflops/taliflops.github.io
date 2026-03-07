@@ -1,35 +1,19 @@
-"use client";
+'use client';
 
-import Toggle from "@/components/ToggleScreenMode";
-import {
-  type ReactNode,
-  createContext,
-  useContext,
-  useEffect,
-  useState,
-} from "react";
-import { Montserrat } from "next/font/google";
+import Toggle from 'components/ToggleScreenMode';
+import { type ReactNode, createContext, useContext, useEffect, useState } from 'react';
+import { Montserrat } from 'next/font/google';
 
-const montserrat = Montserrat({
-  subsets: ["latin"],
-  display: "swap",
-  preload: true,
-});
+const montserrat = Montserrat({ subsets: ['latin'], display: 'swap', preload: true });
 
 enum Theme {
-  DARK = "dark",
-  LIGHT = "light",
+  DARK = 'dark',
+  LIGHT = 'light'
 }
 
-type ThemeProviderState = {
-  theme: Theme;
-  setTheme: (theme: Theme) => void;
-};
+type ThemeProviderState = { theme: Theme; setTheme: (theme: Theme) => void };
 
-const initialState: ThemeProviderState = {
-  theme: Theme.LIGHT,
-  setTheme: () => null,
-};
+const initialState: ThemeProviderState = { theme: Theme.LIGHT, setTheme: () => null };
 
 const ThemeProviderContext = createContext<ThemeProviderState>(initialState);
 
@@ -37,10 +21,10 @@ const ThemeProvider = ({ children }: { children: ReactNode }) => {
   const [theme, setTheme] = useState<Theme>(Theme.DARK);
 
   useEffect(() => {
-    console.log("Checking user preferences");
-    const preferredTheme = localStorage.getItem("skillhabit__theme-mode");
-    if (typeof preferredTheme === "string") {
-      const theme = preferredTheme === "light" ? Theme.LIGHT : Theme.DARK;
+    console.log('Checking user preferences');
+    const preferredTheme = localStorage.getItem('bereal__theme-mode');
+    if (typeof preferredTheme === 'string') {
+      const theme = preferredTheme === 'light' ? Theme.LIGHT : Theme.DARK;
       setTheme(theme);
       return;
     }
@@ -48,7 +32,7 @@ const ThemeProvider = ({ children }: { children: ReactNode }) => {
     console.log(`A new user! Welcome, there's no preferred
         theme stored, we're gonna fallback to your user preferences
         in the system defaults`);
-    if (window.matchMedia("(prefers-color-scheme: dark)").matches) {
+    if (window.matchMedia('(prefers-color-scheme: dark)').matches) {
       console.log(`The user's system points they prefer dark mode`);
       setTheme(Theme.DARK);
       return;
@@ -62,7 +46,7 @@ const ThemeProvider = ({ children }: { children: ReactNode }) => {
   }, []);
 
   useEffect(() => {
-    localStorage.setItem("skillhabit__theme-mode", theme);
+    localStorage.setItem('bereal__theme-mode', theme);
   }, [theme]);
 
   return (
@@ -72,7 +56,7 @@ const ThemeProvider = ({ children }: { children: ReactNode }) => {
         className={`${montserrat.className} ${theme}`}
       >
         <head>
-          <title>SkillHabit</title>
+          <title>BeReal</title>
           <meta
             name="description"
             content="Let's see how this rolls."
@@ -89,8 +73,7 @@ const ThemeProvider = ({ children }: { children: ReactNode }) => {
 const useTheme = () => {
   const context = useContext(ThemeProviderContext);
 
-  if (context === undefined)
-    throw new Error("useTheme must be used within a ThemeProvider");
+  if (context === undefined) throw new Error('useTheme must be used within a ThemeProvider');
 
   return context;
 };

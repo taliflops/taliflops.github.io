@@ -1,30 +1,13 @@
-import styles from "styles/card.module.scss";
-import Image, { StaticImageData } from "next/image";
+import styles from 'styles/card.module.scss';
+import Image, { StaticImageData } from 'next/image';
 
-const Card = ({
-  title,
-  subtitle,
-  image,
-  isStack,
-  openModal,
-}: {
-  title: string;
-  subtitle: string;
-  isStack: boolean;
-  image: StaticImageData;
-  openModal: () => void;
-}) => (
-  <div
-    className={isStack ? styles.stack : styles.card}
-    onClick={openModal}
-  >
+const Card = ({ image }: { image: StaticImageData }) => (
+  <div>
     <Image
       className={styles.image}
-      alt={`${title} card`}
+      alt={`card`}
       src={image}
     />
-    <h3 className={styles.title}>{title}</h3>
-    <p className={styles.subtitle}>{subtitle}</p>
   </div>
 );
 

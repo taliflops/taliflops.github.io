@@ -1,6 +1,7 @@
-import styles from "styles/modal.module.scss";
-import Image from "next/image";
-import { ModalContent } from "@/Types";
+import styles from "@/assets/styles/modal.module.scss"
+import Image from "next/image"
+import { ModalContent } from "@/Types"
+import { Close } from '@/assets/images'
 
 const Modal = ({ closeModal, title, subtitle, image }: ModalContent) => (
   <>
@@ -9,6 +10,16 @@ const Modal = ({ closeModal, title, subtitle, image }: ModalContent) => (
       onClick={closeModal}
     />
     <div className={title ? styles.modal : styles.hiddenModal}>
+      <div
+        className={styles.close}
+        onClick={closeModal}
+      >
+        <Close />
+      </div>
+      <div className={styles.content}>
+        <h2>{title}</h2>
+        <p>{subtitle}</p>
+      </div>
       {image && (
         <Image
           className={styles.image}
@@ -16,16 +27,8 @@ const Modal = ({ closeModal, title, subtitle, image }: ModalContent) => (
           alt={title || ""}
         />
       )}
-      <div className={styles.content}>
-        <h2>{title}</h2>
-        <p>{subtitle}</p>
-      </div>
-      {/* <div
-        className={styles.close}
-        onClick={closeModal}
-      /> */}
     </div>
   </>
-);
+)
 
-export default Modal;
+export default Modal

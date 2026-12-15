@@ -1,5 +1,5 @@
-import styles from './particles.module.scss';
-import type { ReactNode, JSX } from 'react';
+// import styles from './particles.module.scss';
+import type { ReactNode, JSX } from 'react'
 
 const Icon = ({
   opacity,
@@ -9,15 +9,15 @@ const Icon = ({
   children,
   ...rest
 }: {
-  opacity?: number;
-  title?: string;
-  className?: string;
-  side?: number;
-  children: ReactNode;
+  opacity?: number
+  title?: string
+  className?: string
+  side?: number
+  children: ReactNode
 }) => (
   <svg
     opacity={opacity ?? 1}
-    className={`${className} icon`}
+    className={`${className ? className : ''} icon`}
     height={side}
     width={side}
     viewBox="0 0 16 16"
@@ -27,15 +27,15 @@ const Icon = ({
     <title>{`${title} icon`}</title>
     {children}
   </svg>
-);
+)
 
 export const Pencil = ({
   opacity,
   className,
   ...rest
 }: {
-  opacity?: number;
-  className?: string;
+  opacity?: number
+  className?: string
 }): JSX.Element => (
   <Icon
     {...rest}
@@ -50,15 +50,15 @@ export const Pencil = ({
       fill="currentColor"
     />
   </Icon>
-);
+)
 
 export const User = ({
   opacity,
   className,
   ...rest
 }: {
-  opacity?: number;
-  className?: string;
+  opacity?: number
+  className?: string
 }): JSX.Element => (
   <Icon
     {...rest}
@@ -73,15 +73,15 @@ export const User = ({
       fill="currentColor"
     />
   </Icon>
-);
+)
 
 export const Settings = ({
   opacity,
   className,
   ...rest
 }: {
-  opacity?: number;
-  className?: string;
+  opacity?: number
+  className?: string
 }): JSX.Element => (
   <Icon
     {...rest}
@@ -96,15 +96,15 @@ export const Settings = ({
       fill="currentColor"
     />
   </Icon>
-);
+)
 
 export const Sunset = ({
   opacity,
   className,
   ...rest
 }: {
-  opacity?: number;
-  className?: string;
+  opacity?: number
+  className?: string
 }): JSX.Element => (
   <Icon
     {...rest}
@@ -120,15 +120,15 @@ export const Sunset = ({
       fill="currentColor"
     />
   </Icon>
-);
+)
 
 export const Sun = ({
   opacity,
   className,
   ...rest
 }: {
-  opacity?: number;
-  className?: string;
+  opacity?: number
+  className?: string
 }): JSX.Element => (
   <Icon
     {...rest}
@@ -144,15 +144,15 @@ export const Sun = ({
       fill="currentColor"
     />
   </Icon>
-);
+)
 
 export const MoonAndStar = ({
   opacity,
   className,
   ...rest
 }: {
-  opacity?: number;
-  className?: string;
+  opacity?: number
+  className?: string
 }): JSX.Element => (
   <Icon
     title="moon"
@@ -168,15 +168,15 @@ export const MoonAndStar = ({
       fill="currentColor"
     />
   </Icon>
-);
+)
 
 export const Moon = ({
   opacity,
   className,
   ...rest
 }: {
-  opacity?: number;
-  className?: string;
+  opacity?: number
+  className?: string
 }): JSX.Element => (
   <Icon
     title="moon"
@@ -202,15 +202,15 @@ export const Moon = ({
       </clipPath>
     </defs>
   </Icon>
-);
+)
 
 export const Target = ({
   opacity,
   className,
   ...rest
 }: {
-  opacity?: number;
-  className?: string;
+  opacity?: number
+  className?: string
 }): JSX.Element => (
   <Icon
     {...rest}
@@ -226,15 +226,15 @@ export const Target = ({
       fill="currentColor"
     />
   </Icon>
-);
+)
 
 export const Attribute = ({
   opacity,
   className,
   ...rest
 }: {
-  opacity?: number;
-  className?: string;
+  opacity?: number
+  className?: string
 }): JSX.Element => (
   <Icon
     {...rest}
@@ -251,15 +251,15 @@ export const Attribute = ({
       {' '}
     </path>
   </Icon>
-);
+)
 
 export const Collection = ({
   opacity,
   className,
   ...rest
 }: {
-  opacity?: number;
-  className?: string;
+  opacity?: number
+  className?: string
 }): JSX.Element => (
   <Icon
     {...rest}
@@ -275,15 +275,15 @@ export const Collection = ({
       fill="currentColor"
     />
   </Icon>
-);
+)
 
 export const Sample = ({
   opacity,
   className,
   ...rest
 }: {
-  opacity?: number;
-  className?: string;
+  opacity?: number
+  className?: string
 }): JSX.Element => (
   <Icon
     {...rest}
@@ -299,15 +299,15 @@ export const Sample = ({
       fill="currentColor"
     />
   </Icon>
-);
+)
 
 export const Menu = ({
   opacity,
   className,
   ...rest
 }: {
-  opacity?: number;
-  className?: string;
+  opacity?: number
+  className?: string
 }): JSX.Element => (
   <Icon
     {...rest}
@@ -323,15 +323,15 @@ export const Menu = ({
       fill="currentColor"
     />
   </Icon>
-);
+)
 
 export const Pause = ({
   opacity,
   className,
   ...rest
 }: {
-  opacity?: number;
-  className?: string;
+  opacity?: number
+  className?: string
 }): JSX.Element => (
   <Icon
     {...rest}
@@ -347,15 +347,15 @@ export const Pause = ({
       fill="currentColor"
     />
   </Icon>
-);
+)
 
 export const Null = ({
   opacity,
   className,
   ...rest
 }: {
-  opacity?: number;
-  className?: string;
+  opacity?: number
+  className?: string
 }): JSX.Element => (
   <Icon
     {...rest}
@@ -371,15 +371,15 @@ export const Null = ({
       fill="currentColor"
     />
   </Icon>
-);
+)
 
 export const Book = ({
   opacity,
   className,
   ...rest
 }: {
-  opacity?: number;
-  className?: string;
+  opacity?: number
+  className?: string
 }): JSX.Element => (
   <Icon
     {...rest}
@@ -395,15 +395,15 @@ export const Book = ({
       fill="currentColor"
     />
   </Icon>
-);
+)
 
 export const Bookmark = ({
   opacity,
   className,
   ...rest
 }: {
-  opacity?: number;
-  className?: string;
+  opacity?: number
+  className?: string
 }): JSX.Element => (
   <Icon
     {...rest}
@@ -419,15 +419,15 @@ export const Bookmark = ({
       fill="currentColor"
     />
   </Icon>
-);
+)
 
 export const Histogram = ({
   opacity,
   className,
   ...rest
 }: {
-  opacity?: number;
-  className?: string;
+  opacity?: number
+  className?: string
 }): JSX.Element => (
   <Icon
     {...rest}
@@ -443,15 +443,15 @@ export const Histogram = ({
       fill="currentColor"
     />
   </Icon>
-);
+)
 
 export const Barchart = ({
   opacity,
   className,
   ...rest
 }: {
-  opacity?: number;
-  className?: string;
+  opacity?: number
+  className?: string
 }): JSX.Element => (
   <Icon
     {...rest}
@@ -466,15 +466,15 @@ export const Barchart = ({
       clipRule="evenodd"
     />
   </Icon>
-);
+)
 
 export const Certified = ({
   opacity,
   className,
   ...rest
 }: {
-  opacity?: number;
-  className?: string;
+  opacity?: number
+  className?: string
 }): JSX.Element => (
   <Icon
     {...rest}
@@ -489,15 +489,15 @@ export const Certified = ({
       fill="currentColor"
     />
   </Icon>
-);
+)
 
 export const Followup = ({
   opacity,
   className,
   ...rest
 }: {
-  opacity?: number;
-  className?: string;
+  opacity?: number
+  className?: string
 }): JSX.Element => (
   <Icon
     {...rest}
@@ -512,15 +512,15 @@ export const Followup = ({
       fill="currentColor"
     />
   </Icon>
-);
+)
 
 export const Academy = ({
   opacity,
   className,
   ...rest
 }: {
-  opacity?: number;
-  className?: string;
+  opacity?: number
+  className?: string
 }): JSX.Element => (
   <Icon
     {...rest}
@@ -535,15 +535,15 @@ export const Academy = ({
       fill="currentColor"
     />
   </Icon>
-);
+)
 
 export const Piechart = ({
   opacity,
   className,
   ...rest
 }: {
-  opacity?: number;
-  className?: string;
+  opacity?: number
+  className?: string
 }): JSX.Element => (
   <Icon
     {...rest}
@@ -558,15 +558,15 @@ export const Piechart = ({
       fill="currentColor"
     />
   </Icon>
-);
+)
 
 export const Chart = ({
   opacity,
   className,
   ...rest
 }: {
-  opacity?: number;
-  className?: string;
+  opacity?: number
+  className?: string
 }): JSX.Element => (
   <Icon
     {...rest}
@@ -582,15 +582,15 @@ export const Chart = ({
       fill="currentColor"
     />
   </Icon>
-);
+)
 
 export const FunctionIcon = ({
   opacity,
   className,
   ...rest
 }: {
-  opacity?: number;
-  className?: string;
+  opacity?: number
+  className?: string
 }): JSX.Element => (
   <Icon
     {...rest}
@@ -605,15 +605,15 @@ export const FunctionIcon = ({
       fill="currentColor"
     />
   </Icon>
-);
+)
 
 export const Lambda = ({
   opacity,
   className,
   ...rest
 }: {
-  opacity?: number;
-  className?: string;
+  opacity?: number
+  className?: string
 }): JSX.Element => (
   <Icon
     {...rest}
@@ -628,15 +628,15 @@ export const Lambda = ({
       fill="currentColor"
     />
   </Icon>
-);
+)
 
 export const Enter = ({
   opacity,
   className,
   ...rest
 }: {
-  opacity?: number;
-  className?: string;
+  opacity?: number
+  className?: string
 }): JSX.Element => (
   <Icon
     {...rest}
@@ -653,15 +653,15 @@ export const Enter = ({
       fill="currentColor"
     />
   </Icon>
-);
+)
 
 export const Home = ({
   opacity,
   className,
   ...rest
 }: {
-  opacity?: number;
-  className?: string;
+  opacity?: number
+  className?: string
 }): JSX.Element => (
   <Icon
     {...rest}
@@ -676,15 +676,15 @@ export const Home = ({
       fill="currentColor"
     />
   </Icon>
-);
+)
 
 export const Users = ({
   opacity,
   className,
   ...rest
 }: {
-  opacity?: number;
-  className?: string;
+  opacity?: number
+  className?: string
 }): JSX.Element => (
   <Icon
     {...rest}
@@ -699,15 +699,15 @@ export const Users = ({
       fill="currentColor"
     />
   </Icon>
-);
+)
 
 export const Record = ({
   opacity,
   className,
   ...rest
 }: {
-  opacity?: number;
-  className?: string;
+  opacity?: number
+  className?: string
 }): JSX.Element => (
   <Icon
     {...rest}
@@ -722,15 +722,15 @@ export const Record = ({
       fill="currentColor"
     />
   </Icon>
-);
+)
 
 export const Message = ({
   opacity,
   className,
   ...rest
 }: {
-  opacity?: number;
-  className?: string;
+  opacity?: number
+  className?: string
 }): JSX.Element => (
   <Icon
     {...rest}
@@ -745,15 +745,15 @@ export const Message = ({
       fill="currentColor"
     />
   </Icon>
-);
+)
 
 export const Gear = ({
   opacity,
   className,
   ...rest
 }: {
-  opacity?: number;
-  className?: string;
+  opacity?: number
+  className?: string
 }): JSX.Element => (
   <Icon
     {...rest}
@@ -768,24 +768,123 @@ export const Gear = ({
       fill="currentColor"
     />
   </Icon>
-);
+)
 
-export const Particles = ({ isLoading = false }: { isLoading?: boolean }) => (
-  <div className={styles.wrap}>
-    <div className={styles[`container${isLoading ? '_loading' : ''}`]}>
-      <div className={isLoading ? styles.particle : styles.slice} />
-      <div className={isLoading ? styles.particle : styles.slice} />
-      <div className={isLoading ? styles.particle : styles.slice} />
-      <div className={isLoading ? styles.particle : styles.slice} />
-      <div className={isLoading ? styles.particle : styles.slice} />
-      <div className={isLoading ? styles.particle : styles.slice} />
-      <div className={isLoading ? styles.particle : styles.hide} />
-      <div className={isLoading ? styles.particle : styles.hide} />
-      <div className={isLoading ? styles.particle : styles.hide} />
-      <div className={isLoading ? styles.particle : styles.hide} />
-      <div className={isLoading ? styles.particle : styles.hide} />
-      <div className={isLoading ? styles.particle : styles.hide} />
-      <div className={isLoading ? styles.particle : styles.hide} />
-    </div>
-  </div>
-);
+export const Email = ({
+  opacity,
+  className,
+  ...rest
+}: {
+  opacity?: number
+  className?: string
+}): JSX.Element => (
+  <Icon
+    {...rest}
+    title="Enter"
+    {...{ opacity }}
+    {...{ className }}
+  >
+    <path d="M13.3,1.5H2.8l5.3,4.5L13.4,1.5h-.1ZM1.5,2.4v7.1c0,.6.4,1,1,1h11c.6,0,1-.4,1-1V2.4l-6,5.1-.5.4-.5-.4L1.5,2.4ZM0,0h16v9.5c0,1.4-1.1,2.5-2.5,2.5H2.5c-1.4,0-2.5-1.1-2.5-2.5V0Z"
+      fillRule="evenodd"
+      clipRule="evenodd"
+      fill="currentColor"
+    />
+  </Icon >
+)
+
+export const LinkedIn = ({
+  opacity,
+  className,
+  ...rest
+}: {
+  opacity?: number
+  className?: string
+}): JSX.Element => (
+  <Icon
+    {...rest}
+    side={20}
+    title="Enter"
+    {...{ opacity }}
+    {...{ className }}
+  >
+    <path d="M1.5,0C.7,0,0,.7,0,1.5v9c0,.8.7,1.5,1.5,1.5h9c.8,0,1.5-.7,1.5-1.5V1.5c0-.8-.7-1.5-1.5-1.5H1.5ZM2.7,3.5c.5,0,.8-.3.8-.8s-.3-.8-.7-.8-.8.3-.8.8.3.8.7.8h0ZM3.5,4.5v5.5h-1.5v-5.5h1.5ZM5,10h1.5v-3.1s0-1.1,1.1-1.1.9,1.2.9,1.2v3h1.5v-3.2c0-1.7-.8-2.3-1.9-2.3s-1.6.8-1.6.8v-.8h-1.5v5.5h0Z" fillRule="evenodd" clipRule="evenodd" fill="currentColor"
+    />
+  </Icon >
+)
+
+export const Github = ({
+  opacity,
+  className,
+  ...rest
+}: {
+  opacity?: number
+  className?: string
+}): JSX.Element => (
+  <Icon
+    {...rest}
+    side={20}
+    title="Enter"
+    {...{ opacity }}
+    {...{ className }}
+  >
+    <path d="M6.5,0C2.9,0,0,2.9,0,6.5s1.9,5.3,4.4,6.2c.3,0,.5,0,.5-.3v-1.2c-1.6.3-2.1-.4-2.2-.8,0-.2-.4-.8-.7-.9-.2,0-.6-.4,0-.4s.9.5,1,.7c.6,1,1.5.7,1.9.5,0-.4.2-.7.4-.9-1.4-.2-3-.7-3-3.2s.2-1.3.7-1.8c0-.2-.3-.8,0-1.7,0,0,.6-.2,1.8.7.5,0,1.1-.2,1.6-.2s1.1,0,1.6.2c1.2-.8,1.8-.7,1.8-.7.4.9,0,1.6,0,1.7.4.5.7,1,.7,1.8,0,2.5-1.5,3.1-3,3.2.2.2.4.6.4,1.2v1.8c0,.2,0,.4.4.3,1.3-.4,2.4-1.3,3.2-2.4.8-1.1,1.2-2.4,1.2-3.8,0-3.6-2.9-6.5-6.5-6.5h.3,0Z" fillRule="evenodd" clipRule="evenodd" fill="currentColor"
+    />
+  </Icon >
+)
+
+export const Close = ({
+  opacity,
+  className,
+  ...rest
+}: {
+  opacity?: number
+  className?: string
+}): JSX.Element => (
+  <Icon
+    {...rest}
+    title="Enter"
+    {...{ opacity }}
+    {...{ className }}
+  >
+    <path d="M10.6,11.7l.5.5,1.1-1.1-.5-.5-4.5-4.5L11.7,1.6l.5-.5-1.1-1.1-.5.5-4.5,4.5L1.6.5l-.5-.5L0,1.1l.5.5,4.5,4.5L.5,10.6l-.5.5,1.1,1.1.5-.5,4.5-4.5,4.5,4.5Z" fillRule="evenodd" clipRule="evenodd" fill="currentColor"
+    />
+  </Icon >
+)
+
+export const ExternalLink = ({
+  opacity,
+  className,
+  ...rest
+}: {
+  opacity?: number
+  className?: string
+}): JSX.Element => (
+  <Icon
+    {...rest}
+    title="Enter"
+    {...{ opacity }}
+    {...{ className }}
+  >
+    <path d="M3.3,0v1.5h6.4L0,11.2l1.1,1.1L10.8,2.6v6.4h1.5V1c0-.6-.4-1-1-1H3.3Z" fillRule="evenodd" clipRule="evenodd" fill="currentColor" />
+  </Icon >
+)
+
+// export const Particles = ({ isLoading = false }: { isLoading?: boolean }) => (
+//   <div className={styles.wrap}>
+//     <div className={styles[`container${isLoading ? '_loading' : ''}`]}>
+//       <div className={isLoading ? styles.particle : styles.slice} />
+//       <div className={isLoading ? styles.particle : styles.slice} />
+//       <div className={isLoading ? styles.particle : styles.slice} />
+//       <div className={isLoading ? styles.particle : styles.slice} />
+//       <div className={isLoading ? styles.particle : styles.slice} />
+//       <div className={isLoading ? styles.particle : styles.slice} />
+//       <div className={isLoading ? styles.particle : styles.hide} />
+//       <div className={isLoading ? styles.particle : styles.hide} />
+//       <div className={isLoading ? styles.particle : styles.hide} />
+//       <div className={isLoading ? styles.particle : styles.hide} />
+//       <div className={isLoading ? styles.particle : styles.hide} />
+//       <div className={isLoading ? styles.particle : styles.hide} />
+//       <div className={isLoading ? styles.particle : styles.hide} />
+//     </div>
+//   </div>
+// );

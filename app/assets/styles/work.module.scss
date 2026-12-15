@@ -1,0 +1,29 @@
+.heading {
+  font-size: 3rem;
+  margin: 0 0 4rem;
+  padding: 1rem;
+  font-weight: 500;
+}
+
+.container {
+  margin-bottom: 7rem;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: 0 2rem;
+}
+
+.column {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.service {
+  height: 300px;
+  background-color: var(--surface);
+  box-shadow: var(--shadow);
+  padding: 1rem;
+}

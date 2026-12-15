@@ -1,0 +1,26 @@
+.heading {
+  font-size: 3rem;
+  margin: 0 0 2rem;
+  padding: 1rem;
+}
+
+.linksContainer {
+  display: flex;
+  margin: 2rem 0 5rem 0;
+  gap: 1rem;
+  flex-direction: column;
+  padding: 0 2rem;
+}
+
+.link {
+  color: var(--foreground);
+  text-decoration-line: none;
+  cursor: pointer;
+  display: flex;
+  gap: 1rem;
+  align-items: flex-end;
+  opacity: .6;
+  &:hover {
+    opacity: 1;
+  }
+}

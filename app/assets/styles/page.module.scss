@@ -1,22 +1,28 @@
 .container {
+  width: min(100%, 80rem);
+  margin: 0 auto 2rem;
   display: flex;
-  justify-content: center;
-  align-items: center;
-  flex-wrap: wrap;
-  gap: 2rem;
-  width: min(100%, 70rem);
-  margin: 0 auto;
+  flex-direction: column;
+  border-top: 1px solid var(--border);
 }
 
-.menu {
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  gap: 1rem;
-  width: min(100%, 70rem);
-  margin: 0 auto;
-  padding: 5rem 0 0;
-  > * {
-    cursor: pointer;
-  }
+.sectionTitle {
+  opacity: .4;
+  font-size: 1.2rem;
+  font-weight: 500;
+  padding: 0 1rem;
 }
+
+// .menu {
+//   display: flex;
+//   justify-content: center;
+//   align-items: center;
+//   gap: 1rem;
+//   width: min(100%, 70rem);
+//   margin: 0 auto;
+//   padding: 5rem 0 0;
+//   > * {
+//     cursor: pointer;
+//   }
+// }
+

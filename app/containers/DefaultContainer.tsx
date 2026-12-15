@@ -1,23 +1,23 @@
-'use client';
-import Phone from '@/components/Phone';
-// import Welcome from 'components/Welcome';
-// import Card from 'components/Card';
-import styles from 'styles/page.module.scss';
-import img1 from 'assets/icons/img1.png';
-// import img2 from 'assets/icons/img2.png';
-// import img3 from 'assets/icons/img3.png';
-// import img4 from 'assets/icons/img4.png';
-// import img5 from 'assets/icons/img5.png';
-// import img6 from 'assets/icons/img6.png';
-// import img7 from 'assets/icons/img7.png';
-// import img8 from 'assets/icons/img8.png';
-import personal from 'assets/icons/personal.png';
-import official from 'assets/icons/official.png';
-import nonfriend from 'assets/icons/nonfriend.png';
-import friendly from 'assets/icons/friendly.png';
-import { useEffect, useState } from 'react';
-// import Modal from 'components/Modal';
-import { StaticImageData } from 'next/image';
+'use client'
+import Phone from '@/components/Phone'
+// import Welcome from '@/components/Welcome';
+// import Card from '@/components/Card';
+import styles from '@/assets/styles/page.module.scss'
+import img1 from '@/assets/images/img1.png'
+// import img2 from '@/assets/images/img2.png';
+// import img3 from '@/assets/images/img3.png';
+// import img4 from '@/assets/images/img4.png';
+// import img5 from '@/assets/images/img5.png';
+// import img6 from '@/assets/images/img6.png';
+// import img7 from '@/assets/images/img7.png';
+// import img8 from '@/assets/images/img8.png';
+import personal from '@/assets/images/personal.png'
+import official from '@/assets/images/official.png'
+import nonfriend from '@/assets/images/nonfriend.png'
+import friendly from '@/assets/images/friendly.png'
+import { useEffect, useState } from 'react'
+// import Modal from '@/components/Modal';
+import { StaticImageData } from 'next/image'
 // import { CardContent } from '@/Types';
 
 // const mock = {
@@ -49,11 +49,11 @@ const images: Record<string, StaticImageData> = {
   official: official,
   nonfriend: nonfriend,
   friendly: friendly
-};
+}
 
 const DefaultContainer = ({ slug }: { slug?: string }) => {
   // const [isModalOpen, showModal] = useState<null | CardContent>(null);
-  const [profile, setProfile] = useState<StaticImageData>(images.profile);
+  const [profile, setProfile] = useState<StaticImageData>(images.profile)
 
   return (
     <>
@@ -95,7 +95,7 @@ const DefaultContainer = ({ slug }: { slug?: string }) => {
         closeModal={() => showModal(null)}
       /> */}
     </>
-  );
-};
+  )
+}
 
-export default DefaultContainer;
+export default DefaultContainer

@@ -7,30 +7,16 @@
     "strict": true,
     "noEmit": true,
     "incremental": true,
-    "module": "esnext",
+    "module": "NodeNext",
     "esModuleInterop": true,
-    "moduleResolution": "node",
+    "moduleResolution": "nodenext",
     "resolveJsonModule": true,
     "isolatedModules": true,
     "jsx": "preserve",
     "forceConsistentCasingInFileNames": true,
-    "plugins": [
-      {
-        "name": "next"
-      }
-    ],
-    "baseUrl": "./app/",
+    "plugins": [{ "name": "next" }],
     "paths": {
-      "@/*": ["*"],
-      "components/*": ["components/*"],
-      "Types/*": ["Types.tsx"],
-      "styles/*": ["assets/styles/*"],
-      "pages/*": ["pages/*"],
-      "assets/*": ["assets/*"],
-      "utils/*": ["utils/*"],
-      "services/*": ["services/*"],
-      "hooks/*": ["hooks/*"],
-      "contexts/*": ["contexts/*"]
+      "@/*": ["./app/*"]
     }
   },
   "include": ["next-env.d.ts", ".next/types/**/*.ts", "**/*.ts", "**/*.tsx"],

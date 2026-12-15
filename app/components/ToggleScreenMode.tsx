@@ -1,12 +1,12 @@
-"use client";
+"use client"
 
-import { Moon, Sun } from "assets/icons";
-import { Theme, useTheme } from "contexts/ThemeContext";
-import styles from "styles/toggle-screen-mode.module.scss";
-import { ReactNode } from "react";
+import { Moon, Sun } from "@/assets/images"
+import { Theme, useTheme } from "@/contexts/ThemeContext"
+import styles from "@/assets/styles/toggle-screen-mode.module.scss"
+import { ReactNode } from "react"
 
 const Toggle = ({ children }: { children: ReactNode }) => {
-  const { theme, setTheme } = useTheme();
+  const { theme, setTheme } = useTheme()
 
   return (
     <div className={styles.container}>
@@ -21,7 +21,7 @@ const Toggle = ({ children }: { children: ReactNode }) => {
       </div>
       {children}
     </div>
-  );
-};
+  )
+}
 
-export default Toggle;
+export default Toggle

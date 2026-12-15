@@ -1,4 +1,4 @@
-'use client';
+'use client'
 
 import {
   Academy,
@@ -9,8 +9,8 @@ import {
   Pencil,
   Settings,
   User
-} from '@/assets/icons';
-import { MenuOption, MenuOptions } from '@/Types';
+} from '@/assets/images'
+import { MenuOption, MenuOptions } from '@/Types'
 import {
   type ReactNode,
   createContext,
@@ -19,7 +19,7 @@ import {
   useState,
   Dispatch,
   SetStateAction
-} from 'react';
+} from 'react'
 
 const menuOptionsMap: MenuOptions = {
   HOME: { label: '', path: '', Icon: () => <></> },
@@ -31,32 +31,32 @@ const menuOptionsMap: MenuOptions = {
   ACADEMY: { label: 'Academy', path: 'academy', Icon: () => <Academy /> },
   USERS: { label: 'Users & Groups', path: 'users-groups', Icon: () => <User /> },
   CONFIGURE: { label: 'Configure', path: 'configure', Icon: () => <Settings /> }
-};
+}
 
-const menuOptionsList = Object.values(menuOptionsMap);
+const menuOptionsList = Object.values(menuOptionsMap)
 
-type MenuProviderState = { currentMenu: MenuOption; setActiveMenu: (option: MenuOption) => void };
+type MenuProviderState = { currentMenu: MenuOption; setActiveMenu: (option: MenuOption) => void }
 
-const initialState = { currentMenu: menuOptionsMap.HOME, setActiveMenu: () => null };
+const initialState = { currentMenu: menuOptionsMap.HOME, setActiveMenu: () => null }
 
-const MenuProviderContext = createContext<MenuProviderState>(initialState);
+const MenuProviderContext = createContext<MenuProviderState>(initialState)
 
 const MenuProvider = ({ children }: { children: ReactNode }) => {
-  const [currentMenu, setActiveMenu] = useState<MenuOption>(menuOptionsMap.HOME);
+  const [currentMenu, setActiveMenu] = useState<MenuOption>(menuOptionsMap.HOME)
 
   return (
     <MenuProviderContext.Provider value={{ currentMenu, setActiveMenu }}>
       {children}
     </MenuProviderContext.Provider>
-  );
-};
+  )
+}
 
 const useMenu = () => {
-  const context = useContext(MenuProviderContext);
+  const context = useContext(MenuProviderContext)
 
-  if (context === undefined) throw new Error('useMenu must be used within a MenuProvider');
+  if (context === undefined) throw new Error('useMenu must be used within a MenuProvider')
 
-  return context;
-};
+  return context
+}
 
-export { MenuProvider, useMenu, menuOptionsList, menuOptionsMap };
+export { MenuProvider, useMenu, menuOptionsList, menuOptionsMap }

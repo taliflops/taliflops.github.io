@@ -129,13 +129,5 @@
 .scrollArea {
   overflow-y: scroll;
   scroll-behavior: smooth;
-  height: auto;
-  max-height: 100vh;
-  // position: absolute;
-  // top: 0;
-  // left: 0;
-  // width: 100vw;
-  // overflow-y: auto;
-  // display: flex;
-  // flex-direction: column;
+  height: 100vh;
 }

@@ -1,7 +1,7 @@
-import styles from 'styles/menu-footer.module.scss';
-import { Home, Users, Record, Message } from '@/assets/icons';
-import Image from 'next/image';
-import avatar from 'assets/icons/avatar.png';
+import styles from '@/assets/styles/menu-footer.module.scss'
+import { Home, Users, Record, Message } from '@/assets/images'
+import Image from 'next/image'
+import avatar from '@/assets/images/avatar.png'
 
 const MenuFooter = () => (
   <div className={styles.container}>
@@ -15,6 +15,6 @@ const MenuFooter = () => (
       src={avatar}
     />
   </div>
-);
+)
 
-export default MenuFooter;
+export default MenuFooter

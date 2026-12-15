@@ -1,5 +1,5 @@
-import DefaultContainer from "./containers/DefaultContainer";
+import PortfolioContainer from "@/containers/PortfolioContainer";
 
-const Page = () => <DefaultContainer />;
+const Page = () => <PortfolioContainer />;
 
 export default Page;

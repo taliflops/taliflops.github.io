@@ -1,14 +1,14 @@
-'use client';
+'use client'
 
-import { ReactNode, useState } from 'react';
-import Menu from 'components/Menu';
-import { ThemeProvider } from './contexts/ThemeContext';
-import { MenuProvider } from './contexts/MenuContext';
-import styles from 'styles/menu.module.scss';
-import 'styles/globals.scss';
+import { ReactNode, useState } from 'react'
+import Menu from '@/components/Menu'
+import { ThemeProvider } from './contexts/ThemeContext'
+import { MenuProvider } from './contexts/MenuContext'
+import styles from '@/assets/styles/menu.module.scss'
+import '@/assets/styles/globals.scss'
 
 const Layout = ({ children }: { children: ReactNode }) => {
-  const [isOpen, setOpen] = useState(false);
+  const [isOpen, setOpen] = useState(false)
 
   return (
     <ThemeProvider>
@@ -22,10 +22,10 @@ const Layout = ({ children }: { children: ReactNode }) => {
         <Menu
           {...{ isOpen }}
           {...{ setOpen }}
-        />
-      </MenuProvider> */}
+        /> */}
+      {/* </MenuProvider> */}
     </ThemeProvider>
-  );
-};
+  )
+}
 
-export default Layout;
+export default Layout
